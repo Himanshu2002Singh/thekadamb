@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+*.log
+
+# Local settings: copy .env.example to .env (set the same variables on the host when deploying)
+.env
+
+.DS_Store
+Thumbs.db

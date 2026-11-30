@@ -1,0 +1,15 @@
+/* The Kadamb: wooden theme. The partials are imported in cascade order, so keep this order. */
+@import "./base.css";
+@import "./buttons.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./sections.css";
+@import "./pages.css";
+@import "./footer.css";
+@import "./drawer.css";
+@import "./reveal.css";
+@import "./build.css";
+@import "./marquee.css";
+@import "./loader.css";
+@import "./whatsapp.css";
+@import "./responsive.css";

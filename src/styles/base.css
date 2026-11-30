@@ -1,0 +1,65 @@
+/* ---------- Tokens, reset and type ---------- */
+:root {
+  --walnut: #2a1a10;
+  --walnut-2: #3b2517;
+  --teak: #6b4226;
+  --honey: #b9834a;
+  --brass: #c9a063;
+  --paper: #f4ebdd;
+  --paper-2: #eadcc6;
+  --ink: #2a1d14;
+  --muted: #7a6656;
+  --line: #d8c6aa;
+  --radius: 4px;
+  --nav-h: 76px;
+  --announce-h: 32px; /* measured by the header */
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Jost", system-ui, sans-serif;
+  --grain: url("https://images.unsplash.com/photo-1621295693450-080546d2ec8e?auto=format&fit=crop&w=1600&q=60");
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  /* faint paper/wood fibre texture */
+  background-image:
+    repeating-linear-gradient(90deg, rgba(107, 66, 38, .025) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(0deg, rgba(107, 66, 38, .018) 0 1px, transparent 1px 11px);
+  line-height: 1.65;
+  font-size: 16px;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+.container { width: min(1240px, 92%); margin-inline: auto; }
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); }
+h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
+h3 { font-size: 1.45rem; }
+em { font-style: italic; color: var(--honey); }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: .7rem;
+  font-size: .75rem; letter-spacing: .25em; text-transform: uppercase; color: var(--honey);
+}
+.eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+
+/* ---------- Wood surfaces ---------- */
+.wood {
+  background-color: var(--walnut);
+  background-image: linear-gradient(rgba(30, 17, 9, .82), rgba(30, 17, 9, .88)), var(--grain);
+  background-size: cover; background-position: center;
+  color: var(--paper);
+}
+.wood .muted { color: #c7b39b; }
+
+/* carved double-rule divider */
+.carved { height: 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; }
+.carved::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px;
+  background: var(--honey); transform: translate(-50%, -50%) rotate(45deg);
+}

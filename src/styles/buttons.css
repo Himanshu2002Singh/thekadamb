@@ -1,0 +1,23 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .95rem 1.8rem; border-radius: var(--radius);
+  font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500;
+  transition: background .25s, color .25s, border-color .25s, transform .25s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-brass { background: var(--brass); color: var(--walnut); }
+.btn-brass:hover { background: #d9b47c; }
+.btn-dark { background: var(--walnut); color: var(--paper); }
+.btn-dark:hover { background: var(--teak); }
+.btn-outline { border: 1px solid currentColor; }
+.btn-outline:hover { background: var(--walnut); color: var(--paper); border-color: var(--walnut); }
+.wood .btn-outline:hover { background: var(--paper); color: var(--walnut); }
+.full { width: 100%; }
+.link-btn {
+  font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--teak);
+  border-bottom: 1px solid transparent; transition: border-color .2s;
+}
+.link-btn:hover { border-color: var(--teak); }
+.icon-btn { width: 42px; height: 42px; display: grid; place-items: center; position: relative; }
+.icon-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; }
