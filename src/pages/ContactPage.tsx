@@ -59,9 +59,13 @@ export function ContactPage() {
                 <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
               </Detail>
             )}
-            {SITE.phone && (
+            {SITE.phones.length > 0 && (
               <Detail label="Phone">
-                <a href={telLink(SITE.phone)}>{SITE.phone}</a>
+                {SITE.phones.map((phone) => (
+                  <a key={phone} href={telLink(phone)}>
+                    {phone}
+                  </a>
+                ))}
               </Detail>
             )}
             {whatsapp && (
@@ -71,8 +75,7 @@ export function ContactPage() {
                 </a>
               </Detail>
             )}
-            {SITE.address && <Detail label="Workshop">{SITE.address}</Detail>}
-            <Detail label="Hours">Mon–Sat, 10am–7pm IST</Detail>
+            {SITE.address && <Detail label="Address">{SITE.address}</Detail>}
           </dl>
         </aside>
 

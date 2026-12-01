@@ -52,7 +52,7 @@ function ProductDetail({ product }: { product: Product }) {
             </span>
             <h1>{product.name}</h1>
             <p>
-              Built by hand in our Jodhpur workshop with traditional joinery and a hand-rubbed oil finish. Every piece is made to order,
+              Built by hand in our workshop with traditional joinery and a hand-rubbed oil finish. Every piece is made to order,
               so small variations in grain and tone are part of its character.
             </p>
             <dl className="specs">

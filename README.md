@@ -1,6 +1,6 @@
 # The Kadamb website
 
-Frontend for The Kadamb, a handcrafted solid wood furniture brand from Jodhpur. Designed and developed by Trusting Brains.
+Frontend for The Kadamb, a handcrafted wooden furniture and décor brand from Haryana, India.
 
 Built with React, TypeScript and Vite, with React Router for the pages. three.js powers the 3D sideboard in the hero and the scroll-driven "How a Kadamb piece comes together" section on the home page. The site is enquiry-based: visitors build an enquiry list and send it on WhatsApp, with no prices or checkout.
 
@@ -34,12 +34,12 @@ Contact details and the WhatsApp button come from `.env` (copy `.env.example` if
 | --- | --- |
 | `VITE_WHATSAPP_NUMBER` | WhatsApp number with country code, digits only, e.g. `919876543210`. Leave empty to hide all WhatsApp links. |
 | `VITE_WHATSAPP_MESSAGE` | Pre-filled first message |
-| `VITE_CONTACT_PHONE` | Phone number in the footer and on the contact page |
+| `VITE_CONTACT_PHONE` | Phone numbers in the footer and on the contact page, separated by commas |
 | `VITE_CONTACT_EMAIL` | Email in the footer and on the contact page |
-| `VITE_ADDRESS` | Workshop address |
+| `VITE_ADDRESS` | Address in the footer and on the contact page |
 | `VITE_INSTAGRAM_URL`, `VITE_LINKEDIN_URL` | Social links, hidden when empty |
 
-Values are baked in at build time: restart `npm run dev` or rebuild after changing them. On Vercel or Netlify, set the same variables in the project settings. The phone and WhatsApp numbers currently in `.env` are placeholders.
+Values are baked in at build time: restart `npm run dev` or rebuild after changing them. On Vercel or Netlify, set the same variables in the project settings. The details in `.env` come from the company profile, and WhatsApp uses the first phone number.
 
 ## Pages
 
@@ -57,6 +57,7 @@ Values are baked in at build time: restart `npm run dev` or rebuild after changi
 src/
   main.tsx, App.tsx    entry point and routes
   paths.ts             every internal URL
+  assets/              the logo
   config/site.ts       settings from .env, WhatsApp and phone links
   data/                collections, products and photo URLs
   components/          layout (header, footer), product card and grid, shared sections
@@ -68,6 +69,8 @@ src/
   styles/              stylesheet partials, imported in order by styles/index.css
 public/
   models/, art/        3D models and the painting used in the hero
+  favicon.ico          browser tab icon, the tree from the logo
+  apple-touch-icon.png home screen icon
 ```
 
 The 3D scenes are plain TypeScript modules. React mounts each one into a container, passes it state such as the chosen finish, and disposes of it when the page changes. three.js is split into its own chunk and loads only on the home page.

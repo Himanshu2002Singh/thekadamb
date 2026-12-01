@@ -26,7 +26,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div ref={announceRef} className="announce">
-        Handcrafted in Jodhpur · Solid wood · Made to order · Pan-India &amp; export delivery
+        Handcrafted in India · Solid wood · Made to order · Pan-India &amp; export delivery
       </div>
       <nav className="nav container">
         <button

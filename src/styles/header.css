@@ -16,9 +16,8 @@
   transition: box-shadow .3s;
 }
 .scrolled .nav { box-shadow: 0 8px 30px rgba(42, 26, 16, .08); }
-.logo { display: flex; align-items: center; gap: .6rem; font-family: var(--serif); font-size: 1.45rem; letter-spacing: .2em; color: var(--walnut); }
-.logo.light { color: var(--paper); }
-.logo-mark { width: 34px; height: 34px; color: var(--honey); }
+.logo { flex-shrink: 0; }
+.logo img { width: 64px; height: auto; }
 .nav-links { display: flex; gap: 2.4rem; }
 .nav-links a { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; position: relative; padding: .4rem 0; }
 .nav-links a::after {

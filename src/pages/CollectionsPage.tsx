@@ -40,7 +40,7 @@ export function CollectionsPage() {
             Made from wood. <em>Made for living.</em>
           </>
         }
-        text="Seven collections of solid wood furniture, each piece built to order in our Jodhpur workshop."
+        text="Seven collections of solid wood furniture, each piece built to order in our own workshop."
       />
 
       <div className="toolbar">

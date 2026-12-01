@@ -13,7 +13,7 @@ export function Footer() {
     <footer className="site-footer wood">
       <div className="container footer-grid">
         <div>
-          <Logo light />
+          <Logo />
           <p className="muted">
             {SITE.tagline}
             <br />
@@ -38,7 +38,11 @@ export function Footer() {
         <div>
           <h4>Get in touch</h4>
           {SITE.email && <a href={`mailto:${SITE.email}`}>{SITE.email}</a>}
-          {SITE.phone && <a href={telLink(SITE.phone)}>{SITE.phone}</a>}
+          {SITE.phones.map((phone) => (
+            <a key={phone} href={telLink(phone)}>
+              {phone}
+            </a>
+          ))}
           {SITE.address && <p className="muted">{SITE.address}</p>}
           <div className="socials">
             {SITE.instagram && (
@@ -61,9 +65,6 @@ export function Footer() {
       </div>
       <div className="container footer-bottom">
         <span>© {YEAR} The Kadamb. All rights reserved.</span>
-        <span>
-          Designed and developed by <strong>Trusting Brains</strong>
-        </span>
       </div>
     </footer>
   );

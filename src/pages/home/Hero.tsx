@@ -122,7 +122,7 @@ export function Hero() {
       </div>
       <div className="container">
         <div className="hero-content">
-          <span className="eyebrow">Solid wood · Handcrafted in Jodhpur</span>
+          <span className="eyebrow">Solid wood · Handcrafted in India</span>
           <h1>
             <span className="split-line">
               <span>Furniture with roots.</span>

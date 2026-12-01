@@ -1,15 +1,14 @@
 /* ---------- Loader ---------- */
 .loader {
-  position: fixed; inset: 0; z-index: 200; display: grid; place-content: center; justify-items: center; gap: 1rem;
-  background: var(--walnut); color: var(--brass); font-family: var(--serif); letter-spacing: .4em;
+  position: fixed; inset: 0; z-index: 200; display: grid; place-items: center;
+  background: var(--walnut);
   transition: opacity .7s, visibility .7s;
 }
 .loaded .loader { opacity: 0; visibility: hidden; }
+/* Same paper disc as the footer logo */
 .loader-mark {
-  width: 54px; height: 54px; border-radius: 50%;
-  background: radial-gradient(circle, var(--honey) 0 38%, transparent 40%),
-    repeating-conic-gradient(var(--brass) 0 4deg, transparent 4deg 22.5deg);
-  -webkit-mask: radial-gradient(circle, #000 0 70%, transparent 71%); mask: radial-gradient(circle, #000 0 70%, transparent 71%);
-  animation: spin 2.4s linear infinite;
+  display: grid; place-items: center; width: 170px; aspect-ratio: 1; border-radius: 50%; background: var(--paper);
+  animation: breathe 2s ease-in-out infinite;
 }
-@keyframes spin { to { transform: rotate(360deg); } }
+.loader-mark img { width: 74%; height: auto; }
+@keyframes breathe { 50% { opacity: .55; transform: scale(.96); } }

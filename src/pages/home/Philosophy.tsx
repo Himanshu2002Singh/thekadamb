@@ -18,8 +18,8 @@ export function Philosophy() {
             Like the kadamb tree, good furniture grows <em>slowly</em> and stays for generations.
           </blockquote>
           <p className="muted">
-            The Kadamb is a workshop of carpenters, carvers and polishers in Jodhpur. We work only in solid, seasoned wood and build
-            every piece to order, so each one leaves our floor with its own grain, knots and character.
+            At The Kadamb, skilled artisans bring years of expertise to every piece. We choose high-quality wood and build each
+            design to order, so every piece leaves our workshop with its own grain, knots and character.
           </p>
           <div className="stats">
             <div>

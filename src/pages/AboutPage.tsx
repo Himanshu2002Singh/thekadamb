@@ -5,19 +5,24 @@ import { photoUrl } from "../data/images";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { paths } from "../paths";
 
-const PROMISES = [
+// Mission, vision and reasons from The Kadamb's company profile
+const PURPOSE = [
   {
-    title: "Honest material",
-    text: "No particle board and no hidden fillers. Solid sheesham, mango, teak, acacia and walnut, sustainably sourced.",
+    title: "Our mission",
+    text: "To craft high-quality wooden furniture and décor that combines traditional craftsmanship with modern design, bringing elegance, durability and function to every space.",
   },
   {
-    title: "Joinery that lasts",
-    text: "Mortise-and-tenon and dovetail joints, reinforced where it matters, so pieces stay sturdy for decades.",
+    title: "Our vision",
+    text: "To become a trusted name in premium wooden creations, known for timeless designs, sustainable practices and exceptional craftsmanship that enhances lifestyles.",
   },
-  {
-    title: "Finished by hand",
-    text: "Every surface is sanded and finished by hand in natural oils and lacquers that deepen with age.",
-  },
+];
+
+const REASONS = [
+  "Premium quality wood",
+  "Custom design solutions",
+  "Durable, long-lasting products",
+  "Affordable pricing",
+  "Skilled craftsmanship",
 ];
 
 const TRADE_SERVICES = [
@@ -28,7 +33,10 @@ const TRADE_SERVICES = [
 ];
 
 export function AboutPage() {
-  usePageMeta("Our Story · The Kadamb", "The Kadamb is a solid wood furniture workshop in Jodhpur, Rajasthan.");
+  usePageMeta(
+    "Our Story · The Kadamb",
+    "The Kadamb crafts premium wooden furniture and décor that blends traditional techniques with contemporary design.",
+  );
 
   return (
     <>
@@ -49,15 +57,21 @@ export function AboutPage() {
           <Reveal>
             <span className="eyebrow">Who we are</span>
             <h2>
-              A workshop in <em>Jodhpur</em>
+              An expression of <em>artistry</em>
             </h2>
             <p className="muted">
-              Jodhpur has been a furniture-making city for generations. The Kadamb brings together carpenters, carvers and polishers
-              from that tradition with clean, modern design.
+              At The Kadamb, we believe furniture is more than just functional: it is an expression of artistry, warmth and timeless
+              elegance. Rooted in a passion for craftsmanship, we create premium wooden furniture and décor that blends traditional
+              techniques with contemporary design.
             </p>
             <p className="muted">
-              We work only in solid, seasoned wood. Every piece is built to order, inspected by hand and packed to travel safely,
-              whether to a home in Mumbai or a showroom overseas.
+              Our collection spans finely crafted wooden décor, designer lamps and lighting, handcrafted tables and chairs, and
+              luxurious sofas. Skilled artisans with years of expertise make every piece, with close attention to detail, durability
+              and the natural beauty of wood.
+            </p>
+            <p className="muted">
+              We choose high-quality materials and sustainable practices, so whether you are furnishing a home or a commercial
+              space, each piece is made to elevate the room and to last.
             </p>
           </Reveal>
         </div>
@@ -69,17 +83,25 @@ export function AboutPage() {
             <div>
               <span className="eyebrow">What we stand for</span>
               <h2>
-                Three <em>promises</em>
+                Mission &amp; <em>vision</em>
               </h2>
             </div>
           </div>
           <div className="values">
-            {PROMISES.map(({ title, text }) => (
+            {PURPOSE.map(({ title, text }) => (
               <Reveal key={title} className="value">
                 <h3>{title}</h3>
                 <p className="muted">{text}</p>
               </Reveal>
             ))}
+            <Reveal className="value">
+              <h3>Why choose us</h3>
+              <ul className="perks muted">
+                {REASONS.map((reason) => (
+                  <li key={reason}>{reason}</li>
+                ))}
+              </ul>
+            </Reveal>
           </div>
         </div>
       </section>

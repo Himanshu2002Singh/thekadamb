@@ -1,12 +1,13 @@
 // Site settings come from .env (VITE_* variables) so they can change without code edits.
 const env = import.meta.env;
 const text = (value?: string) => (value ?? "").trim();
+const list = (value?: string) => text(value).split(",").map((item) => item.trim()).filter(Boolean);
 
 export const SITE = {
   tagline: "Handcrafted in India. Made to be lived with.",
   whatsapp: text(env.VITE_WHATSAPP_NUMBER).replace(/\D/g, ""),
   whatsappMessage: text(env.VITE_WHATSAPP_MESSAGE) || "Hello The Kadamb, I'd like to know more about your furniture.",
-  phone: text(env.VITE_CONTACT_PHONE),
+  phones: list(env.VITE_CONTACT_PHONE),
   email: text(env.VITE_CONTACT_EMAIL),
   address: text(env.VITE_ADDRESS),
   instagram: text(env.VITE_INSTAGRAM_URL),

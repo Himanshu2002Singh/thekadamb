@@ -12,7 +12,7 @@
   section { padding: 4.5rem 0; }
   .menu-toggle { display: grid; }
   .announce { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .62rem; letter-spacing: .12em; }
-  .logo span { font-size: 1.1rem; }
+  .logo img { width: 54px; }
   .nav-links {
     position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0;
     background: var(--paper); border-bottom: 1px solid var(--line);
